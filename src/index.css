@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 35 25% 96%;
+    --foreground: 30 15% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 15% 20%;
+
+    --primary: 30 25% 45%;
+    --primary-foreground: 35 25% 96%;
+
+    --secondary: 35 20% 88%;
+    --secondary-foreground: 30 15% 20%;
+
+    --muted: 35 20% 92%;
+    --muted-foreground: 30 10% 45%;
+
+    --accent: 38 45% 65%;
+    --accent-foreground: 30 15% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 35 25% 96%;
+
+    --border: 35 15% 88%;
+    --input: 35 15% 88%;
+    --ring: 38 45% 65%;
+
+    --radius: 0.5rem;
+    
+    /* Custom massage therapy theme */
+    --warm-beige: 35 25% 96%;
+    --soft-brown: 30 25% 45%;
+    --gold-accent: 38 45% 65%;
+    --cream: 35 20% 92%;
+    --dark-text: 30 15% 20%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(30 25% 45% / 0.9), hsl(38 35% 55% / 0.85));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(35 20% 96%));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(30 15% 20% / 0.08);
+    --shadow-card: 0 2px 12px hsl(30 15% 20% / 0.06);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 30 15% 12%;
+    --foreground: 35 25% 96%;
+
+    --card: 30 15% 15%;
+    --card-foreground: 35 25% 96%;
+
+    --popover: 30 15% 15%;
+    --popover-foreground: 35 25% 96%;
+
+    --primary: 38 45% 65%;
+    --primary-foreground: 30 15% 12%;
+
+    --secondary: 30 15% 20%;
+    --secondary-foreground: 35 25% 96%;
+
+    --muted: 30 15% 20%;
+    --muted-foreground: 35 15% 65%;
+
+    --accent: 38 45% 55%;
+    --accent-foreground: 35 25% 96%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 35 25% 96%;
+
+    --border: 30 15% 20%;
+    --input: 30 15% 20%;
+    --ring: 38 45% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Lato', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
